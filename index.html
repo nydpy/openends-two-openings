@@ -61,13 +61,139 @@ header h1 em{font-style:italic;color:var(--bronze)}
 .note{margin-top:26px;padding:16px 20px;border-left:2px solid var(--bronze);background:var(--sur2);color:var(--mut);font-size:15px;max-width:76ch}
 .note b{color:var(--bone);font-weight:500}
 footer{padding:50px 0 74px;color:var(--dim);font-size:13.5px}
+.s-lab{font-family:"IBM Plex Mono",monospace; font-size:11px; fill:var(--mut); letter-spacing:.04em}
+.s-lab-b{font-family:"IBM Plex Mono",monospace; font-size:11px; fill:var(--bronze); letter-spacing:.09em; text-transform:uppercase}
+.s-sig{fill:var(--signal)}
+.s-know{fill:var(--know)}
+.s-title{font-family:"Instrument Serif",serif; font-size:17px; fill:var(--bone)}
+.row{
+  background:var(--sur); border:1px solid var(--line); border-radius:3px;
+  padding:18px 20px; margin-top:28px; overflow-x:auto;
+}
+.row pre{margin:0; font-family:"IBM Plex Mono",monospace; font-size:12.5px; line-height:1.9; color:var(--mut); white-space:pre}
+.row .k{color:var(--bronze)}
+.row .hl{color:var(--signal)}
+figure{margin:40px 0 0}
+figcaption{
+  margin-top:16px; color:var(--dim); font-size:14px; max-width:64ch;
+  font-family:"IBM Plex Mono",monospace; line-height:1.6;
+}
+.scroller{overflow-x:auto; padding-bottom:6px}
+svg{display:block; max-width:100%; height:auto}
+table{width:100%; border-collapse:collapse; margin-top:32px; font-size:15px}
+th,td{text-align:left; padding:15px 14px; border-bottom:1px solid var(--line); vertical-align:top}
+th{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--bronze); font-weight:500}
+td:first-child{color:var(--bone); font-weight:500; width:30%}
+td{text-align:left; padding:15px 14px; border-bottom:1px solid var(--line); vertical-align:top}
+.diagrams section{padding:56px 0;border-bottom:1px solid var(--line)}
+.diagrams h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15;max-width:22ch}
+.diagrams .sub{margin-top:16px;max-width:62ch;color:var(--mut)}
+.diagrams .sub strong{color:var(--bone);font-weight:500}
+figcaption{color:var(--dim)}
 </style>
 <div class="wrap"><header>
 <span class="eyebrow">OpenEnds &middot; compiled from the book</span>
 <h1>Two openings,<br>same <em>moment</em></h1>
-<p class="lede">A finished book, compiled into a timeline of what each character witnessed, then cut at the moment a scene turns. Below: three scenes opened two ways, so you can judge blind whether the compiler earns its keep &mdash; then the winning version as a reader would actually play it, illustrated.</p>
+<p class="lede">A finished book, compiled into a timeline of what each character witnessed, then cut at the moment a scene turns. First, how the cut works and which moments can carry it. Then three scenes opened two ways, so you can judge blind whether the compiler earns its keep. Then the winning version as a reader would actually play it, illustrated.</p>
 </header></div>
 
+<div class="diagrams"><section>
+<div class="wrap">
+  <span class="eyebrow">01 &nbsp;/&nbsp; the cut</span>
+  <h2>A chat scene is a story cut in a different place</h2>
+  <p class="sub">A chapter delivers setup, development, the turn, and then the resolution, in order. A playable scene delivers everything <strong>up to the turn</strong> in one message, and hands the resolution to the reader. Same material. Different cut.</p>
+
+  <figure>
+  <div class="scroller">
+  <svg viewBox="0 0 940 250" role="img" aria-label="A book's beats as a strip, with a scene window ending at the turn and fanning into three branches">
+    <text x="0" y="14" class="s-lab-b">the odyssey &mdash; 1,148 compiled beats</text>
+    <g id="ticks" stroke="var(--ghost)" stroke-width="2"></g>
+
+    <rect x="470" y="26" width="150" height="34" fill="none" stroke="var(--bronze)" stroke-width="1.5" rx="2"/>
+    <text x="470" y="78" class="s-lab-b" fill="var(--bronze)">the scene</text>
+
+    <line x1="620" y1="26" x2="620" y2="70" stroke="var(--signal)" stroke-width="2"/>
+    <text x="628" y="40" class="s-lab s-sig">the turn &mdash; message stops here</text>
+
+    <g>
+      <rect x="120" y="120" width="500" height="58" fill="var(--sur)" stroke="var(--line)"/>
+      <text x="140" y="146" class="s-title">setup &nbsp;&rarr;&nbsp; development &nbsp;&rarr;&nbsp; the turn</text>
+      <text x="140" y="166" class="s-lab">compressed into a few paragraphs the reader opens with</text>
+    </g>
+
+    <path d="M620 149 C 680 149, 700 108, 760 108" fill="none" stroke="var(--signal)" stroke-width="1.5"/>
+    <path d="M620 149 C 680 149, 700 149, 760 149" fill="none" stroke="var(--signal)" stroke-width="1.5"/>
+    <path d="M620 149 C 680 149, 700 190, 760 190" fill="none" stroke="var(--signal)" stroke-width="1.5"/>
+    <circle cx="760" cy="108" r="4" class="s-sig"/><text x="774" y="112" class="s-lab">resolution A</text>
+    <circle cx="760" cy="149" r="4" class="s-sig"/><text x="774" y="153" class="s-lab">resolution B</text>
+    <circle cx="760" cy="190" r="4" class="s-sig"/><text x="774" y="194" class="s-lab">resolution C</text>
+
+    <text x="120" y="228" class="s-lab">the reader supplies the ending &mdash; that is the whole format</text>
+  </svg>
+  </div>
+  <figcaption>The hard part is choosing the window. Put the cut in the wrong place and every branch leads to the same room.</figcaption>
+  </figure>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <span class="eyebrow">02 &nbsp;/&nbsp; leverage</span>
+  <h2>Most moments cannot break. A few carry the rest of the book.</h2>
+  <p class="sub">Compiling a book produces a causal graph: which beat caused which later beat, through what mechanism, and <strong>under what trigger condition</strong>. That last field is the branch. Flip the trigger and everything downstream of it stops being true.</p>
+
+  <div class="row">
+<pre><span class="k">{</span>"cause_beat"<span class="k">:</span> 1<span class="k">,</span> "effect_beat"<span class="k">:</span> 4<span class="k">,</span> "lag_beats"<span class="k">:</span> 3<span class="k">,</span> "chain"<span class="k">:</span> [2, 3]<span class="k">,</span>
+ "mechanism"<span class="k">:</span> "secret deal -> suspicion -> confrontation"<span class="k">,</span>
+ <span class="hl">"trigger_condition"</span><span class="k">:</span> <span class="hl">"A finds evidence"</span><span class="k">,</span> "confidence"<span class="k">:</span> 0.9<span class="k">,</span>
+ "effect_summary"<span class="k">:</span> "[relationship] A->B trust: 2 -> -1"<span class="k">}</span></pre>
+  </div>
+  <p class="sub" style="margin-top:16px">One real row from a compiled book. There are <strong>3,631</strong> of these for one Sherlock volume and <strong>5,075</strong> for Huckleberry Finn.</p>
+
+  <figure>
+  <div class="scroller">
+  <svg viewBox="0 0 940 290" role="img" aria-label="Comparison of a dead-end beat with no downstream effects and a load-bearing beat with many">
+    <text x="0" y="16" class="s-lab-b">beat 147 &mdash; what the prose arm picked</text>
+    <circle cx="70" cy="80" r="13" fill="var(--sur2)" stroke="var(--ghost)" stroke-width="2"/>
+    <line x1="83" y1="80" x2="150" y2="80" stroke="var(--ghost)" stroke-width="1.5"/>
+    <circle cx="163" cy="80" r="7" fill="var(--ghost)"/>
+    <text x="188" y="76" class="s-lab">0 downstream beats</text>
+    <text x="188" y="94" class="s-lab" fill="var(--dim)">&ldquo;Watson accepts the night mission&rdquo; &mdash; reads dramatic, causes nothing</text>
+
+    <line x1="0" y1="130" x2="940" y2="130" stroke="var(--line)"/>
+
+    <text x="0" y="162" class="s-lab-b" fill="var(--signal)">beat 99 &mdash; what the compiled arm picked</text>
+    <circle cx="70" cy="222" r="13" fill="none" stroke="var(--signal)" stroke-width="2.5"/>
+    <g stroke="var(--signal)" stroke-width="1.2" fill="none" opacity=".85">
+      <path d="M83 222 C 130 222, 140 172, 200 172"/>
+      <path d="M83 222 C 130 222, 140 200, 200 200"/>
+      <path d="M83 222 C 130 222, 140 222, 200 222"/>
+      <path d="M83 222 C 130 222, 140 244, 200 244"/>
+      <path d="M83 222 C 130 222, 140 272, 200 272"/>
+      <path d="M200 172 C 250 172, 260 186, 310 186"/>
+      <path d="M200 222 C 250 222, 260 208, 310 208"/>
+      <path d="M200 244 C 250 244, 260 250, 310 250"/>
+      <path d="M310 186 C 360 186, 370 214, 420 214"/>
+      <path d="M310 250 C 360 250, 370 236, 420 236"/>
+    </g>
+    <g fill="var(--signal)">
+      <circle cx="200" cy="172" r="5"/><circle cx="200" cy="200" r="5"/><circle cx="200" cy="222" r="5"/>
+      <circle cx="200" cy="244" r="5"/><circle cx="200" cy="272" r="5"/>
+      <circle cx="310" cy="186" r="5"/><circle cx="310" cy="208" r="5"/><circle cx="310" cy="250" r="5"/>
+      <circle cx="420" cy="214" r="5"/><circle cx="420" cy="236" r="5"/>
+    </g>
+    <text x="460" y="206" class="s-lab s-sig">630+ downstream beats, confidence-weighted</text>
+    <text x="460" y="226" class="s-lab" fill="var(--dim)">Wilson describes the advertisement &mdash; the quiet</text>
+    <text x="460" y="244" class="s-lab" fill="var(--dim)">exposition the whole Red-Headed League plot</text>
+    <text x="460" y="262" class="s-lab" fill="var(--dim)">hangs on. Neither arm picked the other&rsquo;s.</text>
+  </svg>
+  </div>
+  <figcaption>Measured, not illustrative. Both beats are real, from Adventures of Sherlock Holmes as compiled by the pipeline.</figcaption>
+  </figure>
+</div>
+</section>
+
+</div>
 <div class="wrap"><section class="divider">
 <span class="eyebrow">part one</span>
 <h2>Read blind, then reveal</h2>
